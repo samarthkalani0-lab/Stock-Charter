@@ -1045,3 +1045,4 @@ date,ticker,name,open,close,currency
 2026-11-27,^NSEI,Nifty 50,25839.25,25607.2,points
 2026-11-28,INR=X,US dollar in rupees,92.99,92.99,INR
 2026-11-29,INR=X,US dollar in rupees,92.99,92.98,INR
+2026-11-30,INR=X,US dollar in rupees,92.99,92.9125,INR
