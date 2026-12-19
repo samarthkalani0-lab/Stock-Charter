@@ -1231,7 +1231,7 @@ date,ticker,name,open,close,currency
 2026-12-17,RELIANCE.NS,Reliance Industries,1241.1,1244.0,INR
 2026-12-17,SBIN.NS,State Bank of India,1074.0,1082.8,INR
 2026-12-17,^NSEI,Nifty 50,25596.2,25660.25,points
-2026-12-18,AAPL,Apple,331.94,338.37,USD
+2026-12-18,AAPL,Apple,331.72,337.76,USD
 2026-12-18,ADANIPORTS.NS,Adani Ports,1852.8,1825.4,INR
 2026-12-18,ANGELONE.NS,Angel One,400.0,402.7,INR
 2026-12-18,DOMS.NS,DOMS Industries,2379.9,2518.4,INR
@@ -1244,4 +1244,4 @@ date,ticker,name,open,close,currency
 2026-12-18,RELIANCE.NS,Reliance Industries,1247.9,1246.0,INR
 2026-12-18,SBIN.NS,State Bank of India,1086.1,1112.0,INR
 2026-12-18,^NSEI,Nifty 50,25709.6,25728.55,points
-2026-12-19,INR=X,US dollar in rupees,92.295,92.295,INR
+2026-12-19,INR=X,US dollar in rupees,92.295,92.31,INR
