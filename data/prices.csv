@@ -1365,3 +1365,4 @@ date,ticker,name,open,close,currency
 2027-01-01,RELIANCE.NS,Reliance Industries,1225.0,1230.7,INR
 2027-01-01,SBIN.NS,State Bank of India,1076.3,1070.0,INR
 2027-01-01,^NSEI,Nifty 50,25206.3,25275.5,points
+2027-01-02,INR=X,US dollar in rupees,93.55,93.55,INR
